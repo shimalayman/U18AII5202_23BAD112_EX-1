@@ -1,8 +1,13 @@
 Academic Performance Analysis using R
+
 Student Name: SHIMAL AYMAN S
+
 Roll Number: 23BAD112
+
 Tool Used: RStudio (R 4.x)
+
 Libraries: ggplot2, dplyr, tidyr
+
 📌 Objective
 
 To analyze and visualize the internal assessment performance of first-year engineering students across multiple subjects using R. The goal is to identify subject-wise difficulty levels, performance trends across tests, and grade distribution to support academic decision-making.
